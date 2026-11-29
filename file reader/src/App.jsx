@@ -377,7 +377,6 @@ export default function App() {
                 {message}
               </div>
             )}
-
             <div className="mt-6 rounded-2xl border border-slate-800 bg-slate-950/70 p-4">
               <div className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-300">
                 <Code2 size={16} className="text-blue-400" /> Supported content
