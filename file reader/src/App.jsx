@@ -412,8 +412,7 @@ export default function App() {
                   type="button"
                   title="Clear output"
                   aria-label="Clear output"
-                  className="rounded-xl border border-slate-700 p-2.5 text-slate-400 transition hover:bg-slate-800 hover:text-white"
-                >
+                  className="rounded-xl border border-slate-700 p-2.5 text-slate-400 transition hover:bg-slate-800 hover:text-white">
                   <X size={17} />
                 </button>
               )}
