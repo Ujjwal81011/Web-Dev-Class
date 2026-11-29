@@ -506,7 +506,6 @@ export default function App() {
             </div>
           </section>
         </div>
-
         <footer className="mt-8 text-center text-xs leading-6 text-slate-600">
           Files are read locally in your browser. No file content is uploaded to
           a server by this app.
