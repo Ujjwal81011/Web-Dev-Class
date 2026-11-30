@@ -419,8 +419,7 @@ const App = () => {
               accept="image/*"
               onChange={handleChange}
               required
-              className="w-full border border-gray-300 bg-white text-sm"
-            />
+              className="w-full border border-gray-300 bg-white text-sm"/>
           </div>
 
           {/* Terms */}
