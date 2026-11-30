@@ -413,7 +413,6 @@ const App = () => {
             <label className="mb-2 block text-sm font-medium text-gray-800">
               Upload Photo
             </label>
-
             <input
               type="file"
               name="photo"
