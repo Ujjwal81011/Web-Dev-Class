@@ -406,7 +406,6 @@ const App = () => {
                 onChange={handleChange}
                 className="w-full min-w-400px cursor-pointer accent-blue-500"/>
             </div>
-
           </div>
 
           {/* Upload Photo */}
